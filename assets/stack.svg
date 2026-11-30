@@ -15,12 +15,14 @@
   .green { fill:#3fb950 } .purple { fill:#d2a8ff }
 
 
-  .marquee { animation: marquee 24s linear infinite }
-  @keyframes marquee { to { transform: translateX(-50%) } }
+  .chip { opacity:0; animation: chipin .6s ease-out forwards }
+  @keyframes chipin { from { opacity:0; transform:translateY(10px) } to { opacity:1; transform:none } }
   .flow { animation: flow 4s linear infinite }
-  @keyframes flow { to { transform: translateX(560px) } }
+  @keyframes flow { to { transform: translateX(700px) } }
   .led { animation: pulse 1.8s ease-in-out infinite }
   @keyframes pulse { 50% { opacity:.25 } }
+  .glyph { animation: glyph 3.2s ease-in-out infinite }
+  @keyframes glyph { 50% { opacity:.55 } }
 
 ]]></style>
 
@@ -32,10 +34,45 @@
 </defs>
 
 <rect x="0" y="0" width="880" height="108" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-<text x="28" y="40" fill="#58a6ff" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="2">STACK</text>
-<circle cx="86" cy="36" r="4" fill="#3fb950" class="led"/>
-<rect x="28" y="88" width="824" height="1" rx="0" fill="#30363d" />
-<rect x="28" y="87" width="120" height="3" rx="1" fill="url(#linegrad)" class="flow"/>
-<g class="marquee"><text x="0" y="76" fill="#8b949e" font-size="15" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Kotlin  ·  Android  ·  Compose / Glance  ·  Python  ·  C++ / PlatformIO  ·  TypeScript  ·  Lua  ·  Bash  ·  Linux / Termux  ·  ESP32-S3  ·  Cloudflare Workers  ·  GitHub Actions  ·  AI agents  ·  Kotlin  ·  Android  ·  Compose / Glance  ·  Python  ·  C++ / PlatformIO  ·  TypeScript  ·  Lua  ·  Bash  ·  Linux / Termux  ·  ESP32-S3  ·  Cloudflare Workers  ·  GitHub Actions  ·  AI agents</text></g>
+<text x="28" y="34" fill="#58a6ff" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="2">STACK</text>
+<circle cx="86" cy="30" r="4" fill="#3fb950" class="led"/>
+<rect x="28" y="98" width="824" height="1" rx="0" fill="#30363d" />
+<rect x="28" y="97" width="120" height="3" rx="1" fill="url(#linegrad)" class="flow"/>
+
+<g class="chip" style="animation-delay:0.1s">
+  <rect x="28" y="48" width="130" height="40" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+  <rect x="42" y="61" width="20" height="14" rx="7" fill="none" stroke="#58a6ff" stroke-width="1.6"/><line x1="46" y1="61" x2="44" y2="56" stroke="#58a6ff" stroke-width="1.4"/><line x1="58" y1="61" x2="60" y2="56" stroke="#58a6ff" stroke-width="1.4"/><circle cx="47" cy="68" r="1.6" fill="#58a6ff"/><circle cx="57" cy="68" r="1.6" fill="#58a6ff"/>
+  <text x="68" y="73" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Android</text>
+</g>
+
+<g class="chip" style="animation-delay:0.25s">
+  <rect x="166" y="48" width="130" height="40" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+  <text x="181" y="73" fill="#58a6ff" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" class="glyph">&lt;&gt;</text>
+  <text x="206" y="73" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >HTML</text>
+</g>
+
+<g class="chip" style="animation-delay:0.4s">
+  <rect x="304" y="48" width="130" height="40" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+  <rect x="319" y="62" width="16" height="2.5" rx="1" fill="#58a6ff" /><rect x="321" y="67" width="16" height="2.5" rx="1" fill="#3fb950" /><rect x="319" y="72" width="16" height="2.5" rx="1" fill="#58a6ff" />
+  <text x="344" y="73" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >CSS</text>
+</g>
+
+<g class="chip" style="animation-delay:0.55s">
+  <rect x="442" y="48" width="130" height="40" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+  <rect x="457" y="60" width="20" height="16" rx="4" fill="#1c2230" stroke="#d2a8ff" stroke-width="1.2"/><text x="467" y="72" fill="#d2a8ff" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle" font-weight="700">JS</text>
+  <text x="482" y="73" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >JS</text>
+</g>
+
+<g class="chip" style="animation-delay:0.7s">
+  <rect x="580" y="48" width="130" height="40" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+  <rect x="596" y="61" width="16" height="6" rx="3" fill="#58a6ff" /><rect x="596" y="69" width="16" height="6" rx="3" fill="#3fb950" /><circle cx="612" cy="64" r="2" fill="#58a6ff"/><circle cx="596" cy="75" r="2" fill="#3fb950"/>
+  <text x="620" y="73" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Python</text>
+</g>
+
+<g class="chip" style="animation-delay:0.85s">
+  <rect x="718" y="48" width="130" height="40" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+  <path d="M742 60 L751 63 L751 69 Q751 76 742 79 Q733 76 733 69 L733 63 Z" fill="none" stroke="#3fb950" stroke-width="1.6"/><polyline points="738,69 741,72 746,66" fill="none" stroke="#3fb950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="glyph"/>
+  <text x="758" y="73" fill="#e6edf3" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Cybersecurity</text>
+</g>
 
 </svg>
