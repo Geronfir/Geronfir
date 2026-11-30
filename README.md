@@ -7,7 +7,7 @@
 
 My setup started entirely on an Android phone: a full Linux environment via **Termux + proot (Debian)**, a persistent **tmux** workspace, **ESP32-S3 firmware flashed over Wi-Fi OTA**, and **GitHub Actions as my build machine**. Everything below was originally written, compiled, tested and released from that device. The constraint-shaped workflow stuck after the upgrade to a laptop, where I now also use AI agents to plan and ship side projects.
 
-Constraints taught discipline — no desktop IDE meant scripted, reproducible builds; a small CPU and tight RAM meant lean, deliberate code. Those habits carried over to the laptop. I ship anyway.
+Constraints taught discipline — early on, scripted and reproducible builds were the only practical option; a small CPU and tight RAM meant lean, deliberate code. Those habits carried over to the laptop. I ship anyway.
 
 ---
 
