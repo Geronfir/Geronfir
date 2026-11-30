@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ viewBox="0 0 880 118" width="880" height="118" role="img">
+<defs>
+<style><![CDATA[
+
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  .fade { animation: fade .8s ease-out both }
+  @keyframes fade { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:none } }
+  .blink { animation: blink 1s step-end infinite }
+  @keyframes blink { 50% { opacity:0 } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite }
+  @keyframes pulse { 50% { opacity:.25 } }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace }
+  .fg { fill:#e6edf3 } .dim { fill:#8b949e } .blue { fill:#58a6ff }
+  .green { fill:#3fb950 } .purple { fill:#d2a8ff }
+
+
+  .orbit { transform-origin: 60px 59px; animation: spin 7s linear infinite }
+  @keyframes spin { to { transform: rotate(360deg) } }
+  .wave { animation: wave 4s ease-in-out infinite alternate }
+  @keyframes wave { to { transform: scaleY(1.18) } }
+
+]]></style>
+
+<path id="vroute" d="M38 60 Q 50 34 60 60 T 84 60" fill="none"/>
+<filter id="vglow"><feGaussianBlur stdDeviation="4"/></filter>
+
+</defs>
+
+<rect x="0" y="0" width="880" height="118" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<rect x="0" y="18" width="4" height="82" rx="2" fill="#58a6ff" />
+
+<rect x="30" y="29" width="60" height="60" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+<g class="orbit"><circle cx="60" cy="59" r="38" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 232" stroke-linecap="round"/></g>
+<use xlink:href="#vroute" stroke="#58a6ff" stroke-opacity=".18"/>
+<g class="wave" filter="url(#vglow)" opacity=".55">
+  <path d="M38 60 Q 50 34 60 60 T 84 60" fill="none" stroke="#3fb950" stroke-width="6" stroke-linecap="round">
+    <animate attributeName="d" dur="4s" repeatCount="indefinite"
+      values="M38 60 Q 50 34 60 60 T 84 60;
+              M38 60 Q 50 82 60 60 T 84 60;
+              M38 60 Q 50 34 60 60 T 84 60"/>
+  </path>
+</g>
+<circle r="2.5" fill="#58a6ff"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath xlink:href="#vroute"/></animateMotion></circle>
+<text x="60" y="82" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">ESP32</text>
+
+<text x="122" y="50" fill="#e6edf3" font-size="21" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Voxnova-esp32</text>
+<text x="122" y="78" fill="#8b949e" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Gemini Live voice assistant on ESP32-S3</text>
+<rect x="706" y="40" width="150" height="38" rx="19" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+<text x="781" y="64" fill="#58a6ff" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle" letter-spacing="1">AI + HARDWARE</text>
+
+</svg>

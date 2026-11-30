@@ -1,15 +1,33 @@
-# Geronfir
+<div align="center">
+
+<img src="assets/hero.svg" width="880" alt="Animated terminal banner with the name GERONFIR, a typed upgrade command, drifting aurora lights and a progress bar reading 100% shipped">
+
+</div>
+
+**Android (Kotlin) + embedded + Linux-tooling developer — terminal-first, now on a laptop.**
+
+I started out shipping real software from an Android phone. That setup is still part of how I work: scripted, reproducible builds and lean, deliberate code. These days I build from a laptop and use AI agents to plan and ship side projects.
 
 [![Lexiclock build](https://github.com/Geronfir/Lexiclock/actions/workflows/build.yml/badge.svg)](https://github.com/Geronfir/Lexiclock/actions/workflows/build.yml)
 [![Lexiclock release](https://img.shields.io/github/v/release/Geronfir/Lexiclock?label=lexiclock&color=blue)](https://github.com/Geronfir/Lexiclock/releases)
 
-**Android (Kotlin) + embedded + Linux-tooling developer — terminal-first, now on a laptop.** I started out shipping real software from an Android phone.
+<div align="center">
 
-My setup started entirely on an Android phone: a full Linux environment via **Termux + proot (Debian)**, a persistent **tmux** workspace, **ESP32-S3 firmware flashed over Wi-Fi OTA**, and **GitHub Actions as my build machine**. Everything below was originally written, compiled, tested and released from that device. The constraint-shaped workflow stuck after the upgrade to a laptop, where I now also use AI agents to plan and ship side projects.
+<h3><code>geronfir@laptop:~$ ./now --live</code></h3>
 
-Constraints taught discipline — early on, scripted and reproducible builds were the only practical option; a small CPU and tight RAM meant lean, deliberate code. Those habits carried over to the laptop. I ship anyway.
+<img src="assets/now.svg" width="880" alt="Animated NOW panel: currently building with Kotlin, ESP32-S3, Gemini Live API, Lua, Yazi and AI agents">
 
----
+<br>
+
+<h3><code>geronfir@laptop:~$ ls ./featured</code></h3>
+
+<a href="https://github.com/Geronfir/Voxnova-esp32"><img src="assets/voxnova.svg" width="880" alt="Voxnova-esp32 — Gemini Live voice assistant on ESP32-S3, with an animated signal wave"></a>
+
+<a href="https://github.com/Geronfir/Lexiclock"><img src="assets/lexiclock.svg" width="880" alt="Lexiclock — word-clock Android widget, 71 tests passing, with animated clock hands"></a>
+
+<a href="https://github.com/Geronfir/Bifold.yazi"><img src="assets/bifold.svg" width="880" alt="Bifold.yazi — dual-pane Yazi plugin in pure Lua, with an animated pane split"></a>
+
+</div>
 
 ### Featured work
 
@@ -21,12 +39,22 @@ Constraints taught discipline — early on, scripted and reproducible builds wer
 
 **[geronfir.github.io](https://geronfir.github.io)** — portfolio with case studies for the projects above.
 
-### Stack
+<div align="center">
 
-`Kotlin` · `Android` · `Jetpack Compose / Glance` · `Python` · `C++ / PlatformIO` · `TypeScript` · `Lua` · `Bash` · `Linux (Termux, proot)` · `ESP32-S3` · `Cloudflare Workers` · `Git` · `GitHub Actions`
+<h3><code>geronfir@laptop:~$ cat ./stack.json</code></h3>
+
+<img src="assets/stack.svg" width="880" alt="Scrolling stack tags: Kotlin, Android, Compose / Glance, Python, C++ / PlatformIO, TypeScript, Lua, Bash, Linux / Termux, ESP32-S3, Cloudflare Workers, GitHub Actions, AI agents">
+
+<br>
+
+</div>
 
 ### Contact
 
 [Email](mailto:whichrisy@gmail.com) · [Portfolio](https://geronfir.github.io) · [GitHub](https://github.com/Geronfir)
 
-<sub>Born in Termux. Now on a laptop. Still terminal-first.</sub>
+<div align="center">
+
+<img src="assets/footer.svg" width="880" alt="Born in Termux. Now on a laptop. Still terminal-first.">
+
+</div>
