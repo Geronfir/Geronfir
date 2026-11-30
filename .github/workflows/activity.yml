@@ -1,4 +1,4 @@
-name: Refresh activity heatmap
+name: Refresh profile data
 
 on:
   schedule:
@@ -11,21 +11,25 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate heatmap
+      - name: Generate activity heatmap
         run: python3 scripts/gen_activity.py
+      - name: Generate now-building widget
+        run: python3 scripts/gen_now.py
       - name: Commit when changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.svg
+          git add assets/activity.svg assets/now-building.svg
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: refresh activity heatmap"
+            git commit -m "chore: refresh profile data"
             git push
           fi

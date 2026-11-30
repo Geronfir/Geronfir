@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 64" width="880" height="64" role="img">
+<defs><style><![CDATA[@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+
+  .line { opacity:0; animation: show 9s infinite }
+  .l1 { opacity:1; animation-delay:0s }
+  .l2 { animation-delay:3s }
+  .l3 { animation-delay:6s }
+  @keyframes show { 0%,28% { opacity:1; transform:none } 33%,95% { opacity:0; transform:translateY(-7px) } 100% { opacity:1; transform:translateY(7px) } }
+  .caret { animation: blink 1s step-end infinite }
+  @keyframes blink { 50% { opacity:0 } }
+  .led { animation: pulse 2.2s ease-in-out infinite }
+  @keyframes pulse { 50% { opacity:.3 } }
+]]></style></defs>
+
+<rect x="1" y="1" width="878" height="62" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<circle cx="26" cy="32" r="4" fill="#3fb950" class="led"/>
+<g class="line l1"><text x="440" y="40" fill="#e6edf3" font-size="18" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle" font-weight="700">Android &amp; embedded developer</text></g>
+<g class="line l2"><text x="440" y="40" fill="#58a6ff" font-size="18" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle" font-weight="700">Building small, sharp software</text></g>
+<g class="line l3"><text x="440" y="40" fill="#d2a8ff" font-size="18" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle" font-weight="700">Kotlin  ·  ESP32  ·  security</text></g>
+<rect x="812" y="23" width="8" height="19" rx="2" fill="#3fb950" class="caret"/>
+
+</svg>

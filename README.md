@@ -1,35 +1,29 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="880" alt="Animated banner with the name GERONFIR, a typed build command, drifting aurora lights and a progress bar reading projects shipped">
+<img src="assets/typing.svg" width="880" alt="Typing header: Android and embedded developer, building small sharp software, Kotlin ESP32 security">
+<img src="assets/hero.svg" width="880" alt="Animated aurora banner with the name GERONFIR and a typed build command">
 
 </div>
 
-**Android & embedded developer building small, sharp software.**
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Geronfir?tab=repositories"><img src="assets/now-building.svg" width="430" alt="Now building: the most recently pushed public repositories"></a></td>
+<td width="50%" valign="top"><img src="assets/bento-about.svg" width="430" alt="About card: small sharp software, tested scripted shipped, based in Indonesia"></td>
+</tr>
+</table>
 
-I care about what gets shipped, not the machine it was built on. The work below is a word-clock widget with a tested Kotlin engine, a voice assistant running on a microcontroller, and a terminal file-manager plugin. The full tooling story lives on my [portfolio](https://geronfir.github.io).
+### Featured work
 
-[![Lexiclock build](https://github.com/Geronfir/Lexiclock/actions/workflows/build.yml/badge.svg)](https://github.com/Geronfir/Lexiclock/actions/workflows/build.yml)
-[![Lexiclock release](https://img.shields.io/github/v/release/Geronfir/Lexiclock?label=lexiclock&color=blue)](https://github.com/Geronfir/Lexiclock/releases)
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Geronfir/Voxnova-esp32"><img src="assets/tile-voxnova.svg" width="280" alt="Voxnova-esp32 project tile"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Geronfir/Lexiclock"><img src="assets/tile-lexiclock.svg" width="280" alt="Lexiclock project tile"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Geronfir/Bifold.yazi"><img src="assets/tile-bifold.svg" width="280" alt="Bifold.yazi project tile"></a></td>
+</tr>
+</table>
 
-<div align="center">
-
-<h3><code>geronfir@github:~$ ./now --live</code></h3>
-
-<img src="assets/now.svg" width="880" alt="Currently shipping: Lexiclock with 71 JVM tests, Voxnova voice assistant on ESP32-S3, and Bifold dual-pane plugin">
-
-<br>
-
-<h3><code>geronfir@github:~$ ls ./featured</code></h3>
-
-<a href="https://github.com/Geronfir/Voxnova-esp32"><img src="assets/voxnova.svg" width="880" alt="Voxnova-esp32 — Gemini Live voice assistant on ESP32-S3, with an animated signal wave"></a>
-
-<a href="https://github.com/Geronfir/Lexiclock"><img src="assets/lexiclock.svg" width="880" alt="Lexiclock — word-clock Android widget, 71 tests passing, with animated clock hands"></a>
-
-<a href="https://github.com/Geronfir/Bifold.yazi"><img src="assets/bifold.svg" width="880" alt="Bifold.yazi — dual-pane Yazi plugin in pure Lua, with an animated pane split"></a>
-
-</div>
-
-### Projects
+<details>
+<summary>Project notes</summary>
 
 **[Voxnova-esp32](https://github.com/Geronfir/Voxnova-esp32)** — a real-time AI voice assistant on an **ESP32-S3**. Audio from an I2S mic streams to the **Gemini Live API** through a **Cloudflare Workers + Durable Objects** relay, and the reply is spoken back. C++/PlatformIO firmware, TypeScript edge layer, Python flash tooling.
 
@@ -38,6 +32,8 @@ I care about what gets shipped, not the machine it was built on. The work below 
 **[Bifold.yazi](https://github.com/Geronfir/Bifold.yazi)** — a Yazi plugin that gives the terminal file manager a dual-pane layout, with a runtime flip between side-by-side and stacked, pane resizing, and cross-pane copy/move. Pure Lua, no external binaries.
 
 **[geronfir.github.io](https://geronfir.github.io)** — portfolio with case studies for the work above.
+
+</details>
 
 <div align="center">
 
@@ -64,6 +60,15 @@ I care about what gets shipped, not the machine it was built on. The work below 
 </tr>
 </table>
 
-### Contact
+<details>
+<summary>Connect</summary>
 
-[Email](mailto:whichrisy@gmail.com) · [Portfolio](https://geronfir.github.io) · [GitHub](https://github.com/Geronfir)
+<div align="center">
+
+<a href="https://github.com/Geronfir"><img src="assets/icon-github.svg" width="44" alt="GitHub"></a>
+<a href="https://geronfir.github.io"><img src="assets/icon-globe.svg" width="44" alt="Portfolio"></a>
+<a href="mailto:whichrisy@gmail.com"><img src="assets/icon-mail.svg" width="44" alt="Email"></a>
+
+</div>
+
+</details>
