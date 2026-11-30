@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img">
+<defs><style><![CDATA[@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+
+  .travel { animation: travel 3.6s ease-in-out infinite }
+  @keyframes travel { 0%,10% { transform:translateX(0) } 45%,55% { transform:translateX(22px) } 90%,100% { transform:translateX(0) } }
+]]></style></defs>
+
+<rect x="1" y="1" width="278" height="178" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<g>
+<rect x="22" y="22" width="28" height="56" rx="6" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+<rect x="60" y="22" width="28" height="56" rx="6" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+<line x1="56" y1="22" x2="56" y2="78" stroke="#58a6ff" stroke-width="2"/>
+<g class="travel"><rect x="29" y="32" width="14" height="10" rx="3" fill="#58a6ff" /></g>
+<text x="74" y="52" fill="#3fb950" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">↔</text>
+</g>
+<text x="20" y="108" fill="#e6edf3" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Bifold</text>
+<text x="20" y="130" fill="#8b949e" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Dual-pane layout</text><text x="20" y="148" fill="#8b949e" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >for Yazi</text>
+<rect x="20" y="152" width="108" height="20" rx="10" fill="#1c2230" stroke="#30363d" stroke-width="1"/>
+<text x="74" y="166" fill="#d2a8ff" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle" letter-spacing="1">PURE LUA</text>
+
+</svg>

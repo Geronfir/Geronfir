@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 180" width="430" height="180" role="img">
+<defs><style><![CDATA[
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite }
+  @keyframes pulse { 50% { opacity:.25 } }
+  .eq rect { transform-box: fill-box; transform-origin: center; animation: eq 1.2s ease-in-out infinite alternate }
+  .eq rect:nth-child(2) { animation-delay:.2s } .eq rect:nth-child(3) { animation-delay:.4s }
+  @keyframes eq { from { transform: scaleY(.25) } to { transform: scaleY(1) } }
+]]></style></defs>
+
+<rect x="1" y="1" width="428" height="178" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="20" y="30" fill="#58a6ff" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="2">NOW BUILDING</text>
+<circle cx="134" cy="26" r="4" fill="#3fb950" class="pulse"/>
+<g class="eq">
+<rect x="374" y="15" width="5" height="18" rx="2" fill="#58a6ff" /><rect x="383" y="10" width="5" height="23" rx="2" fill="#3fb950" /><rect x="392" y="18" width="5" height="15" rx="2" fill="#d2a8ff" />
+</g>
+
+<circle cx="20" cy="57" r="4" fill="#58a6ff" class="pulse"/>
+<text x="34" y="62" fill="#e6edf3" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Geronfir.github.io</text>
+<text x="34" y="77" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Personal portfolio — Android, emb…</text>
+<text x="408" y="62" fill="#58a6ff" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">today</text>
+<line x1="20" y1="84" x2="410" y2="84" stroke="#30363d" stroke-width="1"/>
+
+<circle cx="20" cy="95" r="4" fill="#3fb950" class="pulse"/>
+<text x="34" y="100" fill="#e6edf3" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Geronfir</text>
+<text x="34" y="115" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >My GitHub profile README — Androi…</text>
+<text x="408" y="100" fill="#3fb950" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">today</text>
+<line x1="20" y1="122" x2="410" y2="122" stroke="#30363d" stroke-width="1"/>
+
+<circle cx="20" cy="133" r="4" fill="#d2a8ff" class="pulse"/>
+<text x="34" y="138" fill="#e6edf3" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Bifold.yazi</text>
+<text x="34" y="153" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Yazi plugin: dual-pane split view…</text>
+<text x="408" y="138" fill="#d2a8ff" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">1mo ago</text>
+<line x1="20" y1="160" x2="410" y2="160" stroke="#30363d" stroke-width="1"/>
+
+
+</svg>
