@@ -3,11 +3,11 @@
 [![Lexiclock build](https://github.com/Geronfir/Lexiclock/actions/workflows/build.yml/badge.svg)](https://github.com/Geronfir/Lexiclock/actions/workflows/build.yml)
 [![Lexiclock release](https://img.shields.io/github/v/release/Geronfir/Lexiclock?label=lexiclock&color=blue)](https://github.com/Geronfir/Lexiclock/releases)
 
-**Android (Kotlin) + embedded + Linux-tooling developer — I build, test and ship real software from an Android phone.** No laptop, no PC.
+**Android (Kotlin) + embedded + Linux-tooling developer — terminal-first, now on a laptop.** I started out shipping real software from an Android phone.
 
-I develop entirely on an Android phone: a full Linux environment via **Termux + proot (Debian)**, a persistent **tmux** workspace, **ESP32-S3 firmware flashed over Wi-Fi OTA**, and **GitHub Actions as my build machine**. Everything below was written, compiled, tested and released from that device.
+My setup started entirely on an Android phone: a full Linux environment via **Termux + proot (Debian)**, a persistent **tmux** workspace, **ESP32-S3 firmware flashed over Wi-Fi OTA**, and **GitHub Actions as my build machine**. Everything below was originally written, compiled, tested and released from that device. The constraint-shaped workflow stuck after the upgrade to a laptop, where I now also use AI agents to plan and ship side projects.
 
-Constraints force discipline — no desktop IDE means scripted, reproducible builds; a small CPU and tight RAM mean lean, deliberate code. I ship anyway.
+Constraints taught discipline — early on, scripted and reproducible builds were the only practical option; a small CPU and tight RAM meant lean, deliberate code. Those habits carried over to the laptop. I ship anyway.
 
 ---
 
@@ -29,4 +29,4 @@ Constraints force discipline — no desktop IDE means scripted, reproducible bui
 
 [Email](mailto:whichrisy@gmail.com) · [Portfolio](https://geronfir.github.io) · [GitHub](https://github.com/Geronfir)
 
-<sub>Built from an Android phone. Yes, really.</sub>
+<sub>Born in Termux. Now on a laptop. Still terminal-first.</sub>
