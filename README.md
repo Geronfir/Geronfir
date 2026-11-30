@@ -52,9 +52,3 @@ I started out shipping real software from an Android phone. That setup is still 
 ### Contact
 
 [Email](mailto:whichrisy@gmail.com) · [Portfolio](https://geronfir.github.io) · [GitHub](https://github.com/Geronfir)
-
-<div align="center">
-
-<img src="assets/footer.svg" width="880" alt="Born in Termux. Now on a laptop. Still terminal-first.">
-
-</div>
