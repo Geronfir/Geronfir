@@ -43,7 +43,7 @@ I started out shipping real software from an Android phone. That setup is still 
 
 <h3><code>geronfir@laptop:~$ cat ./stack.json</code></h3>
 
-<img src="assets/stack.svg" width="880" alt="Scrolling stack tags: Kotlin, Android, Compose / Glance, Python, C++ / PlatformIO, TypeScript, Lua, Bash, Linux / Termux, ESP32-S3, Cloudflare Workers, GitHub Actions, AI agents">
+<img src="assets/stack.svg" width="880" alt="Stack chips with icons: Android, HTML, CSS, JS, Python and Cybersecurity">
 
 <br>
 

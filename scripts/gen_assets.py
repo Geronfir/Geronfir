@@ -296,12 +296,14 @@ project("bifold.svg", PURPLE, "TERMINAL TUI", "Bifold.yazi",
 
 # ---------------------------------------------------------------- stack.svg
 stack_css = f"""
-  .marquee {{ animation: marquee 24s linear infinite }}
-  @keyframes marquee {{ to {{ transform: translateX(-50%) }} }}
+  .chip {{ opacity:0; animation: chipin .6s ease-out forwards }}
+  @keyframes chipin {{ from {{ opacity:0; transform:translateY(10px) }} to {{ opacity:1; transform:none }} }}
   .flow {{ animation: flow 4s linear infinite }}
-  @keyframes flow {{ to {{ transform: translateX(560px) }} }}
+  @keyframes flow {{ to {{ transform: translateX(700px) }} }}
   .led {{ animation: pulse 1.8s ease-in-out infinite }}
   @keyframes pulse {{ 50% {{ opacity:.25 }} }}
+  .glyph {{ animation: glyph 3.2s ease-in-out infinite }}
+  @keyframes glyph {{ 50% {{ opacity:.55 }} }}
 """
 stack_defs = f'''
 <linearGradient id="linegrad" x1="0" y1="0" x2="1" y2="0">
@@ -309,17 +311,64 @@ stack_defs = f'''
   <stop offset=".5" stop-color="{BLUE}" stop-opacity=".8"/>
   <stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></linearGradient>
 '''
-tags = ["Kotlin", "Android", "Compose / Glance", "Python", "C++ / PlatformIO",
-        "TypeScript", "Lua", "Bash", "Linux / Termux", "ESP32-S3",
-        "Cloudflare Workers", "GitHub Actions", "AI agents"]
-row = "  ·  ".join(tags)
+
+
+def chip(x, label, glyph, accent, delay):
+    size = 11 if len(label) > 9 else 12
+    return f'''
+<g class="chip" style="animation-delay:{delay}s">
+  {rect(x, 48, 130, 40, PANEL2, 10, f'stroke="{BORDER}" stroke-width="1"')}
+  {glyph}
+  {text(x + 40, 73, label, FG, size)}
+</g>'''
+
+
+x0 = [28, 166, 304, 442, 580, 718]
+
+# Android: robot head with antennas and two eyes
+android = (f'<rect x="{x0[0]+14}" y="61" width="20" height="14" rx="7" fill="none" stroke="{BLUE}" stroke-width="1.6"/>'
+           f'<line x1="{x0[0]+18}" y1="61" x2="{x0[0]+16}" y2="56" stroke="{BLUE}" stroke-width="1.4"/>'
+           f'<line x1="{x0[0]+30}" y1="61" x2="{x0[0]+32}" y2="56" stroke="{BLUE}" stroke-width="1.4"/>'
+           f'<circle cx="{x0[0]+19}" cy="68" r="1.6" fill="{BLUE}"/>'
+           f'<circle cx="{x0[0]+29}" cy="68" r="1.6" fill="{BLUE}"/>')
+
+# HTML: angle brackets
+html = text(x0[1] + 15, 73, "&lt;&gt;", BLUE, 14, 'font-weight="700" class="glyph"')
+
+# CSS: stacked style layers
+css = "".join(
+    rect(x0[2] + 15 + (2 if i == 1 else 0), 62 + i * 5, 16, 2.5, GREEN if i == 1 else BLUE, 1)
+    for i in range(3)
+)
+
+# JS: square badge with letters
+js = (rect(x0[3] + 15, 60, 20, 16, PANEL2, 4, f'stroke="{PURPLE}" stroke-width="1.2"')
+      + text(x0[3] + 25, 72, "JS", PURPLE, 11, 'text-anchor="middle" font-weight="700"'))
+
+# Python: two interlocking bands
+python = (rect(x0[4] + 16, 61, 16, 6, BLUE, 3)
+          + rect(x0[4] + 16, 69, 16, 6, GREEN, 3)
+          + f'<circle cx="{x0[4]+32}" cy="64" r="2" fill="{BLUE}"/>'
+          + f'<circle cx="{x0[4]+16}" cy="75" r="2" fill="{GREEN}"/>')
+
+# Cybersecurity: shield with check mark
+cyber = (f'<path d="M{x0[5]+24} 60 L{x0[5]+33} 63 L{x0[5]+33} 69 Q{x0[5]+33} 76 {x0[5]+24} 79 '
+         f'Q{x0[5]+15} 76 {x0[5]+15} 69 L{x0[5]+15} 63 Z" fill="none" stroke="{GREEN}" stroke-width="1.6"/>'
+         f'<polyline points="{x0[5]+20},69 {x0[5]+23},72 {x0[5]+28},66" fill="none" stroke="{GREEN}" '
+         f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="glyph"/>')
+
 stack_body = f'''
 {rect(0, 0, 880, 108, PANEL, 14, f'stroke="{BORDER}" stroke-width="1"')}
-{text(28, 40, "STACK", BLUE, 12, 'letter-spacing="2"')}
-<circle cx="86" cy="36" r="4" fill="{GREEN}" class="led"/>
-{rect(28, 88, 824, 1, BORDER)}
-<rect x="28" y="87" width="120" height="3" rx="1" fill="url(#linegrad)" class="flow"/>
-<g class="marquee">{text(0, 76, row + "  ·  " + row, MUTED, 15)}</g>
+{text(28, 34, "STACK", BLUE, 12, 'letter-spacing="2"')}
+<circle cx="86" cy="30" r="4" fill="{GREEN}" class="led"/>
+{rect(28, 98, 824, 1, BORDER)}
+<rect x="28" y="97" width="120" height="3" rx="1" fill="url(#linegrad)" class="flow"/>
+{chip(x0[0], "Android", android, BLUE, .1)}
+{chip(x0[1], "HTML", html, BLUE, .25)}
+{chip(x0[2], "CSS", css, GREEN, .4)}
+{chip(x0[3], "JS", js, PURPLE, .55)}
+{chip(x0[4], "Python", python, BLUE, .7)}
+{chip(x0[5], "Cybersecurity", cyber, GREEN, .85)}
 '''
 (OUT / "stack.svg").write_text(frame(880, 108, stack_body, stack_css, stack_defs))
 
