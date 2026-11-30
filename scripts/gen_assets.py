@@ -323,24 +323,4 @@ stack_body = f'''
 '''
 (OUT / "stack.svg").write_text(frame(880, 108, stack_body, stack_css, stack_defs))
 
-# --------------------------------------------------------------- footer.svg
-footer_css = f"""
-  .dot {{ animation: pulse 2s ease-in-out infinite }}
-  @keyframes pulse {{ 50% {{ opacity:.25 }} }}
-  .caret {{ animation: blink 1s step-end infinite }}
-  @keyframes blink {{ 50% {{ opacity:0 }} }}
-  .p {{ animation: float 6s ease-in-out infinite }}
-  .p2 {{ animation: float 8s ease-in-out 2s infinite }}
-  @keyframes float {{ 0%,100% {{ transform:translateY(0); opacity:.1 }} 50% {{ transform:translateY(-12px); opacity:.6 }} }}
-"""
-footer_body = f'''
-{rect(0, 0, 880, 88, BG, 14, f'stroke="{BORDER}" stroke-width="1"')}
-<circle cx="160" cy="44" r="5" fill="{GREEN}" class="dot"/>
-{text(440, 50, "Born in Termux. Now on a laptop. Still terminal-first.", MUTED, 16, 'text-anchor="middle"')}
-<rect x="706" y="36" width="9" height="17" fill="{BLUE}" class="caret"/>
-<circle cx="80" cy="60" r="2" fill="{BLUE}" class="p"/>
-<circle cx="820" cy="26" r="2" fill="{PURPLE}" class="p2"/>
-'''
-(OUT / "footer.svg").write_text(frame(880, 88, footer_body, footer_css))
-
 print("Generated:", ", ".join(sorted(p.name for p in OUT.glob("*.svg"))))
