@@ -51,10 +51,10 @@
 <circle cx="180" cy="122" r="3" fill="#58a6ff" class="node"/>
 <circle cx="300" cy="52" r="3" fill="#3fb950" class="node"/>
 <circle cx="340" cy="122" r="3" fill="#d2a8ff" class="node"/>
-<text x="374" y="44" fill="#58a6ff" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="2">CURRENTLY BUILDING</text>
-<g class="line" style="animation-delay:.2s"><text x="374" y="76" fill="#e6edf3" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Kotlin  /  ESP32-S3  /  Gemini Live API</text></g>
-<g class="line" style="animation-delay:.45s"><text x="374" y="102" fill="#8b949e" font-size="15" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Lua  /  Yazi  /  terminal tooling</text></g>
-<g class="line" style="animation-delay:.7s"><text x="374" y="126" fill="#8b949e" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >AI agents for planning and shipping side projects</text></g>
+<text x="374" y="44" fill="#58a6ff" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="2">CURRENTLY SHIPPING</text>
+<g class="line" style="animation-delay:.2s"><text x="374" y="76" fill="#e6edf3" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Lexiclock  —  signed release, 71 JVM tests</text></g>
+<g class="line" style="animation-delay:.45s"><text x="374" y="102" fill="#8b949e" font-size="15" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Voxnova  —  Gemini Live voice on ESP32-S3</text></g>
+<g class="line" style="animation-delay:.7s"><text x="374" y="126" fill="#8b949e" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >Bifold  —  dual-pane file manager in Lua</text></g>
 <g class="eq"><rect x="790" y="96" width="7" height="32" rx="3" fill="#58a6ff" /><rect x="804" y="84" width="7" height="44" rx="3" fill="#3fb950" /><rect x="818" y="74" width="7" height="54" rx="3" fill="#58a6ff" /><rect x="832" y="88" width="7" height="40" rx="3" fill="#d2a8ff" /><rect x="846" y="99" width="7" height="29" rx="3" fill="#3fb950" /></g>
 
 </svg>
