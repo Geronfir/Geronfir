@@ -106,7 +106,7 @@ hero_defs = f'''
 <clipPath id="cardClip"><rect x="0" y="0" width="880" height="320" rx="16"/></clipPath>
 <clipPath id="titleClip"><text x="440" y="176" text-anchor="middle" font-size="62"
   font-weight="700" letter-spacing="5" font-family="{MONO}">GERONFIR</text></clipPath>
-<path id="route" d="M40 292 C 240 250, 260 120, 440 150 S 700 250, 842 96" fill="none"/>
+<path id="route" d="M40 296 C 260 262, 360 234, 520 238 S 740 182, 842 120" fill="none"/>
 '''
 grid_lines = "".join(
     f'<line x1="0" y1="{y}" x2="880" y2="{y}" stroke="{BLUE}" stroke-opacity=".07"/>'
@@ -146,9 +146,9 @@ hero_body = f'''
 <circle cx="60" cy="19" r="5" fill="{GREEN}" class="pulse"/>
 {text(840, 24, "zsh", MUTED, 12, 'text-anchor="end"')}
 <g class="typed"><text x="32" y="76" font-size="16">
-  <tspan fill="{GREEN}">geronfir@laptop</tspan><tspan fill="{MUTED}">:</tspan><tspan fill="{BLUE}">~</tspan><tspan fill="{MUTED}">$ ./upgrade --from=termux</tspan>
+  <tspan fill="{GREEN}">geronfir@github</tspan><tspan fill="{MUTED}">:</tspan><tspan fill="{BLUE}">~</tspan><tspan fill="{MUTED}">$ ./featured --ship</tspan>
 </text></g>
-<rect x="452" y="63" width="9" height="17" fill="{BLUE}" class="caret"/>
+<rect x="376" y="63" width="9" height="17" fill="{BLUE}" class="caret"/>
 <g class="fade" style="animation-delay:.35s">
   <text x="440" y="176" text-anchor="middle" font-size="62" font-weight="700" letter-spacing="5"
         font-family="{MONO}" fill="{BLUE}" opacity=".28" filter="url(#soft)">GERONFIR</text>
@@ -156,12 +156,12 @@ hero_body = f'''
         font-family="{MONO}" fill="{FG}">GERONFIR</text>
   <g clip-path="url(#titleClip)"><rect x="0" y="108" width="180" height="82" fill="url(#shine)" class="shine"/></g>
 </g>
-<g class="fade" style="animation-delay:1s">{text(440, 212, "Born in Termux. Now on a laptop. Still terminal-first.", MUTED, 16, 'text-anchor="middle"')}</g>
+<g class="fade" style="animation-delay:1s">{text(440, 212, "Android  ·  embedded  ·  security  —  small, sharp projects.", MUTED, 16, 'text-anchor="middle"')}</g>
 {rect(32, 244, 816, 8, PANEL2, 4)}
 <rect x="32" y="244" width="816" height="8" rx="4" fill="{BLUE}" class="barfill"/>
 <rect x="32" y="244" width="40" height="8" rx="4" fill="{FG}" opacity=".5" class="barspark"/>
-{text(32, 280, "terminal-first workflow", MUTED, 12)}
-{text(848, 280, "100% shipped", GREEN, 12, 'text-anchor="end"')}
+{text(32, 280, "projects shipped", MUTED, 12)}
+{text(848, 280, "always building", GREEN, 12, 'text-anchor="end"')}
 <circle cx="780" cy="120" r="3" fill="{BLUE}" class="p1"/>
 <circle cx="820" cy="180" r="2.5" fill="{GREEN}" class="p2"/>
 <circle cx="100" cy="150" r="3" fill="{PURPLE}" class="p3"/>
@@ -204,10 +204,10 @@ now_body = f'''
 <circle cx="180" cy="122" r="3" fill="{BLUE}" class="node"/>
 <circle cx="300" cy="52" r="3" fill="{GREEN}" class="node"/>
 <circle cx="340" cy="122" r="3" fill="{PURPLE}" class="node"/>
-{text(374, 44, "CURRENTLY BUILDING", BLUE, 12, 'letter-spacing="2"')}
-<g class="line" style="animation-delay:.2s">{text(374, 76, "Kotlin  /  ESP32-S3  /  Gemini Live API", FG, 17)}</g>
-<g class="line" style="animation-delay:.45s">{text(374, 102, "Lua  /  Yazi  /  terminal tooling", MUTED, 15)}</g>
-<g class="line" style="animation-delay:.7s">{text(374, 126, "AI agents for planning and shipping side projects", MUTED, 14)}</g>
+{text(374, 44, "CURRENTLY SHIPPING", BLUE, 12, 'letter-spacing="2"')}
+<g class="line" style="animation-delay:.2s">{text(374, 76, "Lexiclock  —  signed release, 71 JVM tests", FG, 16)}</g>
+<g class="line" style="animation-delay:.45s">{text(374, 102, "Voxnova  —  Gemini Live voice on ESP32-S3", MUTED, 15)}</g>
+<g class="line" style="animation-delay:.7s">{text(374, 126, "Bifold  —  dual-pane file manager in Lua", MUTED, 14)}</g>
 <g class="eq">{rect(790, 96, 7, 32, BLUE, 3)}{rect(804, 84, 7, 44, GREEN, 3)}{rect(818, 74, 7, 54, BLUE, 3)}{rect(832, 88, 7, 40, PURPLE, 3)}{rect(846, 99, 7, 29, GREEN, 3)}</g>
 '''
 (OUT / "now.svg").write_text(frame(880, 152, now_body, now_css, now_defs))

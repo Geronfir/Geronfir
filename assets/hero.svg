@@ -66,7 +66,7 @@
 <clipPath id="cardClip"><rect x="0" y="0" width="880" height="320" rx="16"/></clipPath>
 <clipPath id="titleClip"><text x="440" y="176" text-anchor="middle" font-size="62"
   font-weight="700" letter-spacing="5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">GERONFIR</text></clipPath>
-<path id="route" d="M40 292 C 240 250, 260 120, 440 150 S 700 250, 842 96" fill="none"/>
+<path id="route" d="M40 296 C 260 262, 360 234, 520 238 S 740 182, 842 120" fill="none"/>
 
 </defs>
 
@@ -96,9 +96,9 @@
 <circle cx="60" cy="19" r="5" fill="#3fb950" class="pulse"/>
 <text x="840" y="24" fill="#8b949e" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">zsh</text>
 <g class="typed"><text x="32" y="76" font-size="16">
-  <tspan fill="#3fb950">geronfir@laptop</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ ./upgrade --from=termux</tspan>
+  <tspan fill="#3fb950">geronfir@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ ./featured --ship</tspan>
 </text></g>
-<rect x="452" y="63" width="9" height="17" fill="#58a6ff" class="caret"/>
+<rect x="376" y="63" width="9" height="17" fill="#58a6ff" class="caret"/>
 <g class="fade" style="animation-delay:.35s">
   <text x="440" y="176" text-anchor="middle" font-size="62" font-weight="700" letter-spacing="5"
         font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#58a6ff" opacity=".28" filter="url(#soft)">GERONFIR</text>
@@ -106,12 +106,12 @@
         font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#e6edf3">GERONFIR</text>
   <g clip-path="url(#titleClip)"><rect x="0" y="108" width="180" height="82" fill="url(#shine)" class="shine"/></g>
 </g>
-<g class="fade" style="animation-delay:1s"><text x="440" y="212" fill="#8b949e" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">Born in Termux. Now on a laptop. Still terminal-first.</text></g>
+<g class="fade" style="animation-delay:1s"><text x="440" y="212" fill="#8b949e" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">Android  ·  embedded  ·  security  —  small, sharp projects.</text></g>
 <rect x="32" y="244" width="816" height="8" rx="4" fill="#1c2230" />
 <rect x="32" y="244" width="816" height="8" rx="4" fill="#58a6ff" class="barfill"/>
 <rect x="32" y="244" width="40" height="8" rx="4" fill="#e6edf3" opacity=".5" class="barspark"/>
-<text x="32" y="280" fill="#8b949e" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >terminal-first workflow</text>
-<text x="848" y="280" fill="#3fb950" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">100% shipped</text>
+<text x="32" y="280" fill="#8b949e" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >projects shipped</text>
+<text x="848" y="280" fill="#3fb950" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">always building</text>
 <circle cx="780" cy="120" r="3" fill="#58a6ff" class="p1"/>
 <circle cx="820" cy="180" r="2.5" fill="#3fb950" class="p2"/>
 <circle cx="100" cy="150" r="3" fill="#d2a8ff" class="p3"/>
