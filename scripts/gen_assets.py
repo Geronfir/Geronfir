@@ -66,14 +66,14 @@ hero_css = f"""
   @keyframes grain {{ 0% {{ opacity:.12 }} 50% {{ opacity:.2 }} 100% {{ opacity:.12 }} }}
   .scan {{ animation: scan 7s linear infinite }}
   @keyframes scan {{ 0% {{ transform: translateY(-140px) }} 100% {{ transform: translateY(340px) }} }}
-  .typed {{ clip-path: inset(0 100% 0 0); animation: type 3s steps(44,end) forwards }}
-  @keyframes type {{ to {{ clip-path: inset(0 0 0 0) }} }}
+  .typed {{ animation: type 3s steps(44,end) both }}
+  @keyframes type {{ from {{ clip-path: inset(0 100% 0 0) }} to {{ clip-path: inset(0 0 0 0) }} }}
   .caret {{ animation: blink 1s step-end infinite; animation-delay: 3s }}
   @keyframes blink {{ 50% {{ opacity:0 }} }}
   .shine {{ animation: shine 5.5s ease-in-out infinite }}
   @keyframes shine {{ 0% {{ transform: translateX(-220px) }} 55%,100% {{ transform: translateX(1120px) }} }}
-  .barfill {{ transform-origin: 32px 0; transform: scaleX(0); animation: barfill 2.2s cubic-bezier(.2,.8,.2,1) .6s forwards }}
-  @keyframes barfill {{ to {{ transform: scaleX(1) }} }}
+  .barfill {{ transform-origin: 32px 0; animation: barfill 2.2s cubic-bezier(.2,.8,.2,1) .6s both }}
+  @keyframes barfill {{ from {{ transform: scaleX(0) }} to {{ transform: scaleX(1) }} }}
   .barspark {{ animation: spark 2.6s ease-in-out infinite }}
   @keyframes spark {{ 0%,100% {{ opacity:0; transform:translateX(0) }} 45% {{ opacity:.9 }} 70%,100% {{ transform:translateX(780px) }} }}
   .p1 {{ animation: float 8s ease-in-out infinite }}
@@ -177,8 +177,8 @@ now_css = f"""
   .eq rect:nth-child(2) {{ animation-delay:.15s }} .eq rect:nth-child(3) {{ animation-delay:.3s }}
   .eq rect:nth-child(4) {{ animation-delay:.45s }} .eq rect:nth-child(5) {{ animation-delay:.6s }}
   @keyframes eq {{ from {{ transform:scaleY(.2) }} to {{ transform:scaleY(1) }} }}
-  .line {{ opacity:0; animation: fadein .6s ease-out forwards }}
-  @keyframes fadein {{ to {{ opacity:1 }} }}
+  .line {{ animation: fadein .6s ease-out both }}
+  @keyframes fadein {{ from {{ opacity:0 }} to {{ opacity:1 }} }}
   .node {{ animation: pulse 2.6s ease-in-out infinite }}
   .node:nth-of-type(2) {{ animation-delay:.6s }} .node:nth-of-type(3) {{ animation-delay:1.2s }}
   @keyframes pulse {{ 50% {{ opacity:.2 }} }}
@@ -296,7 +296,7 @@ project("bifold.svg", PURPLE, "TERMINAL TUI", "Bifold.yazi",
 
 # ---------------------------------------------------------------- stack.svg
 stack_css = f"""
-  .chip {{ opacity:0; animation: chipin .6s ease-out forwards }}
+  .chip {{ animation: chipin .6s ease-out both }}
   @keyframes chipin {{ from {{ opacity:0; transform:translateY(10px) }} to {{ opacity:1; transform:none }} }}
   .flow {{ animation: flow 4s linear infinite }}
   @keyframes flow {{ to {{ transform: translateX(700px) }} }}

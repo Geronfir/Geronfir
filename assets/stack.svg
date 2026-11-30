@@ -15,7 +15,7 @@
   .green { fill:#3fb950 } .purple { fill:#d2a8ff }
 
 
-  .chip { opacity:0; animation: chipin .6s ease-out forwards }
+  .chip { animation: chipin .6s ease-out both }
   @keyframes chipin { from { opacity:0; transform:translateY(10px) } to { opacity:1; transform:none } }
   .flow { animation: flow 4s linear infinite }
   @keyframes flow { to { transform: translateX(700px) } }
