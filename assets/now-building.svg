@@ -18,7 +18,7 @@
 <circle cx="20" cy="57" r="4" fill="#58a6ff" class="pulse"/>
 <text x="34" y="62" fill="#e6edf3" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Geronfir</text>
 <text x="34" y="77" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >My GitHub profile README — Androi…</text>
-<text x="408" y="62" fill="#58a6ff" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">yesterday</text>
+<text x="408" y="62" fill="#58a6ff" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="end">today</text>
 <line x1="20" y1="84" x2="410" y2="84" stroke="#30363d" stroke-width="1"/>
 
 <circle cx="20" cy="95" r="4" fill="#3fb950" class="pulse"/>
